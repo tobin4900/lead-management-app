@@ -72,3 +72,5 @@ VITE_BACKEND_URL=http://localhost:8000
 Start the frontend:
 
 npm run dev
+
+Open the URL shown in the terminal (default is usually http://localhost:5173) to access the app.
